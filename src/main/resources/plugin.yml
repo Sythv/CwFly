@@ -1,6 +1,11 @@
 name: CwFly
-version: '${version}'
-
+version: 'v1'
+author: Codewake - Studio
 main: xSythv.Main
 api-version: '26.3'
-load: POSTWORLD
+
+command:
+  fly:
+    description: Toggle flight
+    usage: /fly
+    permission: cwfly.fly
