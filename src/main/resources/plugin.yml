@@ -1,0 +1,6 @@
+name: CwFly
+version: '${version}'
+
+main: xSythv.Main
+api-version: '26.3'
+load: POSTWORLD
