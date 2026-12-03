@@ -4,7 +4,7 @@ author: Codewake - Studio
 main: xSythv.Main
 api-version: '26.3'
 
-command:
+commands:
   fly:
     description: Toggle flight
     usage: /fly

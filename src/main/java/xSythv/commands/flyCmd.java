@@ -15,22 +15,19 @@ public class flyCmd implements CommandExecutor {
             sender.sendMessage("You must be a player to use this command.");
             return true;
         }
-
         if (!sender.hasPermission("cwfly.fly")) {
             sender.sendMessage("You do not have permission to use this command.");
             return true;
         }
-
         if (player.getAllowFlight()) {
             player.setFlying(false);
             player.setAllowFlight(false);
             player.sendMessage("OFF.");
         } else {
-            player.setFlying(true);
             player.setAllowFlight(true);
+            player.setFlying(true);
             player.sendMessage("ON.");
         }
-
         return true;
     }
 }
