@@ -24,10 +24,13 @@ public class flyCmd implements CommandExecutor {
         if (player.getAllowFlight()) {
             player.setFlying(false);
             player.setAllowFlight(false);
+            player.sendMessage("OFF.");
         } else {
             player.setFlying(true);
             player.setAllowFlight(true);
+            player.sendMessage("ON.");
         }
+
         return true;
     }
 }
